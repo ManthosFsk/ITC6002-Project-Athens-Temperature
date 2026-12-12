@@ -1,0 +1,4 @@
+# Python 3.10 or newer (statistics.linear_regression and statistics.correlation, used in B2 and E4)
+# Everything else comes from the standard library (csv, statistics, datetime, urllib, math, os, re, time).
+matplotlib>=3.5
+jupyter

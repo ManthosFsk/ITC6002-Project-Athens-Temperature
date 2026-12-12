@@ -1,0 +1,13 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter auto-saved copies of notebooks
+.ipynb_checkpoints/
+
+# Personal settings and temporary files
+.vscode/
+.venv/
+venv/
+.DS_Store
+~$*
